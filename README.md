@@ -1,5 +1,13 @@
 # 💫 About Me:
-🎓 Computer Science GRADUATE<br>🌱 Currently learning JavaScript, Web Development, and DSA<br>💡 Interested in Full Stack Development<br>🛠️ I enjoy building small projects to improve my practical skills<br>🎯 Goal: Become a skilled Full Stack Developer<br>
+## About Me
+
+Computer Science graduate passionate about building software and solving problems.
+
+Currently learning and working with modern web technologies while strengthening my programming fundamentals and DSA skills.
+
+I believe in learning by building and improving through consistent practice.
+
+**Focus:** Full Stack Development · Problem Solving · Open Source
 
 
 ## 🌐 Socials:

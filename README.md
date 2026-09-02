@@ -1,6 +1,4 @@
 # 💫 About Me:
-## About Me
-
 Computer Science graduate passionate about building software and solving problems.
 
 Currently learning and working with modern web technologies while strengthening my programming fundamentals and DSA skills.
